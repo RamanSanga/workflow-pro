@@ -55,6 +55,7 @@ http://localhost:3000
 ## Demo Credentials
 
 ```text
+Master : master@google.com / password1234
 Admin: admin@google.com / password123
 Member: khushi@google.com / password123
 Member 2: john@google.com / password123
